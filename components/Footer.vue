@@ -200,11 +200,15 @@ onUnmounted(() => {
           <h2
             class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white transition-colors duration-200"
           >
-            Why
-            <span
-              class="bg-gradient-to-r from-violet-400 to-blue-400 bg-clip-text text-transparent"
-              >Annotic</span
-            >?
+            <span class="inline-flex items-center whitespace-nowrap" style="gap: 0em;">
+              <span class="mr-[-0.9em]">Why</span>
+              <img
+                src="/images/name color.png"
+                alt="Annotic"
+                class="h-[1.7em] w-auto"
+              />
+              <span style="margin-left: -0.99em;">?</span>
+            </span>
           </h2>
           <p
             class="mt-4 text-slate-600 dark:text-slate-400/70 text-lg transition-colors duration-200"
@@ -433,12 +437,18 @@ onUnmounted(() => {
                 isDark ? '/images/logo white.png' : '/images/logo black.png'
               "
               alt="Annotic logo"
-              class="h-10 w-auto"
+              class="h-12 w-auto"
             />
-            <span
-              class="text-gray-900 dark:text-white text-[22px] font-semibold tracking-tight"
-              >Annotic</span
-            >
+            <img
+              src="/images/name black.png"
+              alt="Annotic"
+              class="h-[40px] w-auto -ml-8 block dark:hidden"
+            />
+            <img
+              src="/images/name white.png"
+              alt="Annotic"
+              class="h-[40px] w-auto -ml-8 hidden dark:block"
+            />
           </div>
           <p
             class="text-sm leading-8 text-gray-500 dark:text-gray-400 transition-colors duration-200"

@@ -28,18 +28,21 @@ onMounted(() => {
     class="sticky top-0 z-50 border-b border-slate-200/70 dark:border-slate-800/60 bg-white dark:bg-slate-950 backdrop-blur-xl transition-colors duration-200"
   >
     <div
-      class="max-w-7xl mx-auto h-[70px] px-6 flex items-center justify-between"
+      class="relative max-w-7xl mx-auto h-[70px] px-6 flex items-center justify-between"
     >
-      <div class="flex items-center gap-3">
-        <img src="/logo.png" alt="Annotic logo" class="h-10 w-auto" />
+      <div class="flex items-center gap-[0.0rem] -ml-16 shrink-0">
+        <img src="/logo.png" alt="Annotic logo" class="h-12 w-auto" />
 
-        <span
-          class="text-[22px] md:text-[24px] font-bold bg-gradient-to-r from-[#7C5CFF] via-[#6D8CFF] to-[#4FD1FF] bg-clip-text text-transparent"
-          >Annotic</span
-        >
+        <img
+          src="/images/name color.png"
+          alt="Annotic"
+          class="h-11 w-auto -ml-6"
+        />
       </div>
 
-      <div class="hidden md:flex items-center gap-8 text-sm">
+      <div
+        class="hidden md:flex items-center gap-8 text-sm absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
+      >
         <a
           href="#features"
           class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
@@ -62,7 +65,7 @@ onMounted(() => {
         >
       </div>
 
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-3 -mr-16">
         <!-- Theme Toggle Button -->
         <button
           @click="handleToggle"
@@ -107,7 +110,7 @@ onMounted(() => {
         </button>
 
         <button
-          class="px-5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/40 text-sm font-semibold text-slate-900 dark:text-white hover:border-slate-400 dark:hover:border-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800/40 transition-colors duration-200"
+          class="px-5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/40 text-sm font-semibold text-slate-900 dark:text-white hover:bg-[rgba(124,58,237,0.15)] dark:hover:bg-purple-500/20 transition-colors duration-200"
         >
           Try Demo
         </button>
