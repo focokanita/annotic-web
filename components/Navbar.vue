@@ -11,7 +11,7 @@ const publicBase = baseURL.endsWith("/") ? baseURL : `${baseURL}/`;
 const publicSrc = (path: string) => `${publicBase}${path}`;
 
 const logoSrc = publicSrc("logo.png");
-const nameColorSrc = publicSrc("images/name%20color.png");
+const nameColorSrc = publicSrc("images/name-color.png");
 
 const isDark = ref(
   import.meta.client

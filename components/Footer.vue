@@ -10,17 +10,17 @@ const {
 const publicBase = baseURL.endsWith("/") ? baseURL : `${baseURL}/`;
 const publicSrc = (path: string) => `${publicBase}${path}`;
 
-const whyNameSrc = publicSrc("images/name%20color.png");
-const footerNameBlackSrc = publicSrc("images/name%20black.png");
-const footerNameWhiteSrc = publicSrc("images/name%20white.png");
+const whyNameSrc = publicSrc("images/name-color.png");
+const footerNameBlackSrc = publicSrc("images/name-black.png");
+const footerNameWhiteSrc = publicSrc("images/name-white.png");
 
 const isDark = ref(false);
 let themeObserver: MutationObserver | null = null;
 
 const footerLogoSrc = computed(() =>
   isDark.value
-    ? publicSrc("images/logo%20white.png")
-    : publicSrc("images/logo%20black.png"),
+    ? publicSrc("images/logo-white.png")
+    : publicSrc("images/logo-black.png"),
 );
 
 const scrollToSection = (sectionId: string) => {
