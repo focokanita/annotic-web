@@ -1,12 +1,12 @@
 <template>
   <section
     id="how-it-works"
-    class="py-24 px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
+    class="py-16 sm:py-24 px-4 sm:px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
   >
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-14">
         <h2
-          class="text-4xl sm:text-5xl font-semibold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
+          class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
         >
           How It
           <span
@@ -21,9 +21,9 @@
         </p>
       </div>
 
-      <div class="relative grid gap-8 md:grid-cols-4 md:gap-8">
+      <div class="relative grid gap-8 lg:grid-cols-4 lg:gap-8">
         <div
-          class="pointer-events-none absolute left-[12.5%] right-[12.5%] top-8 hidden md:block h-px bg-[#1F2937] transition-colors duration-200"
+          class="pointer-events-none absolute left-[12.5%] right-[12.5%] top-8 hidden lg:block h-px bg-[#1F2937] transition-colors duration-200"
         ></div>
 
         <article class="text-center relative z-10">

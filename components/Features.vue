@@ -16,12 +16,12 @@ import {
 <template>
   <div class="bg-white dark:bg-[#0B0B12] transition-colors duration-200">
     <section
-      class="py-24 px-6 [font-family:Inter,ui-sans-serif,system-ui,sans-serif]"
+      class="py-16 sm:py-24 px-4 sm:px-6 [font-family:Inter,ui-sans-serif,system-ui,sans-serif]"
     >
       <div class="max-w-6xl mx-auto">
         <div class="text-center mb-14">
           <h2
-            class="text-5xl font-extrabold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
+            class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
           >
             The Problem with
             <span
@@ -36,9 +36,9 @@ import {
           </p>
         </div>
 
-        <div class="grid grid-cols-2 gap-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-8">
           <article
-            class="rounded-2xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#8B5CF6] hover:shadow-[0_16px_38px_rgba(139,92,246,0.22)]"
+            class="rounded-2xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#8B5CF6] hover:shadow-[0_16px_38px_rgba(139,92,246,0.22)]"
           >
             <div class="flex items-center gap-3 mb-7">
               <span
@@ -88,7 +88,7 @@ import {
           </article>
 
           <article
-            class="rounded-2xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#F87171] hover:shadow-[0_16px_38px_rgba(248,113,113,0.22)]"
+            class="rounded-2xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] p-6 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#F87171] hover:shadow-[0_16px_38px_rgba(248,113,113,0.22)]"
           >
             <div class="flex items-center gap-3 mb-7">
               <span
@@ -145,12 +145,12 @@ import {
 
     <section
       id="features"
-      class="py-24 px-6 bg-white dark:bg-[#0B0B12] text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
+      class="py-16 sm:py-24 px-4 sm:px-6 bg-white dark:bg-[#0B0B12] text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
     >
       <div class="max-w-7xl mx-auto">
         <div class="text-center mb-14 max-w-3xl mx-auto">
           <h2
-            class="text-4xl sm:text-5xl font-semibold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
+            class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-slate-900 dark:text-[#E5E7EB] transition-colors duration-200"
           >
             Powerful
             <span
@@ -165,7 +165,7 @@ import {
           </p>
         </div>
 
-        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div class="grid gap-6 grid-cols-1 lg:grid-cols-2 xl:grid-cols-4">
           <article
             class="bg-slate-100 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] rounded-xl p-6 transition-all duration-300 hover:border-[#8B5CF6] hover:shadow-[0_20px_50px_rgba(139,92,246,0.20)] hover:-translate-y-1"
           >

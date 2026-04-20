@@ -60,7 +60,7 @@ onUnmounted(() => {
 <template>
   <div class="bg-white dark:bg-[#0B0B12] transition-colors duration-200">
     <section
-      class="pt-24 pb-20 px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
+      class="pt-16 sm:pt-24 pb-14 sm:pb-20 px-4 sm:px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
     >
       <div class="max-w-7xl mx-auto">
         <div class="text-center">
@@ -88,12 +88,12 @@ onUnmounted(() => {
 
     <section
       id="use-cases"
-      class="py-20 px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
+      class="py-16 sm:py-20 px-4 sm:px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
     >
       <div class="max-w-5xl mx-auto">
         <div class="text-center mb-14">
           <h2
-            class="[font-family:Inter,ui-sans-serif,system-ui,sans-serif] text-[32px] md:text-[40px] lg:text-[56px] font-bold tracking-[-0.02em] leading-[1.1] text-center text-slate-900 dark:text-[#E5E7EB] mb-3 transition-colors duration-200"
+            class="[font-family:Inter,ui-sans-serif,system-ui,sans-serif] text-[30px] sm:text-[36px] md:text-[40px] lg:text-[56px] font-bold tracking-[-0.02em] leading-[1.1] text-center text-slate-900 dark:text-[#E5E7EB] mb-3 transition-colors duration-200"
           >
             Built for
             <span
@@ -108,7 +108,7 @@ onUnmounted(() => {
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6">
+        <div class="grid grid-cols-1 lg:grid-cols-6 gap-6">
           <article
             class="lg:col-span-2 bg-slate-100 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] rounded-xl p-6 transition-all duration-300 hover:border-[#8B5CF6] hover:shadow-[0_20px_50px_rgba(139,92,246,0.22)] hover:-translate-y-1"
           >
@@ -210,7 +210,7 @@ onUnmounted(() => {
 
     <section
       id="why-annotic"
-      class="py-20 px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
+      class="py-16 sm:py-20 px-4 sm:px-6 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
     >
       <div class="max-w-7xl mx-auto">
         <div class="text-center mb-14">
@@ -233,7 +233,7 @@ onUnmounted(() => {
           </p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-6">
+        <div class="grid lg:grid-cols-2 gap-6">
           <article
             class="rounded-2xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] p-7 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.01] hover:border-[#8B5CF6] hover:shadow-[0_20px_50px_rgba(139,92,246,0.22)]"
           >
@@ -383,7 +383,7 @@ onUnmounted(() => {
     </section>
 
     <section
-      class="relative overflow-hidden px-6 py-16 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
+      class="relative overflow-hidden px-4 sm:px-6 py-16 bg-white dark:bg-[#0B0B12] transition-colors duration-200"
     >
       <div
         class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(168,85,247,0.15),transparent_70%)]"
@@ -396,7 +396,7 @@ onUnmounted(() => {
           class="rounded-3xl border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] shadow-sm px-8 py-14 sm:px-14 sm:py-16 text-center"
         >
           <h3
-            class="text-5xl font-extrabold tracking-tight text-slate-900 dark:text-[#E5E7EB]"
+            class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-[#E5E7EB]"
           >
             Start Annotating
             <span
@@ -414,7 +414,7 @@ onUnmounted(() => {
 
           <div class="mt-8 flex flex-wrap justify-center gap-4">
             <button
-              class="inline-flex items-center gap-2 rounded-xl px-6 py-3 bg-gradient-to-r from-[#8B5CF6] to-[#22D3EE] text-white font-semibold transition-all duration-300 hover:bg-purple-600 hover:shadow-[0_14px_40px_rgba(124,92,255,0.35)]"
+              class="inline-flex items-center justify-center gap-2 min-h-11 rounded-xl px-6 py-3 bg-gradient-to-r from-[#8B5CF6] to-[#22D3EE] text-white font-semibold transition-all duration-300 hover:bg-purple-600 hover:shadow-[0_14px_40px_rgba(124,92,255,0.35)]"
             >
               <svg
                 class="w-4 h-4"
@@ -432,7 +432,7 @@ onUnmounted(() => {
               Download App
             </button>
             <button
-              class="inline-flex items-center gap-2 rounded-xl px-6 py-3 bg-[#1E3A8A] text-slate-900 dark:text-[#E5E7EB] font-semibold"
+              class="inline-flex items-center justify-center gap-2 min-h-11 rounded-xl px-6 py-3 bg-[#1E3A8A] text-slate-900 dark:text-[#E5E7EB] font-semibold"
             >
               Request Demo
               <span aria-hidden="true">→</span>
@@ -443,9 +443,9 @@ onUnmounted(() => {
     </section>
 
     <footer
-      class="border-t border-slate-200 dark:border-[#1F2937] py-16 px-6 bg-slate-100 dark:bg-[#111827] transition-colors duration-200"
+      class="border-t border-slate-200 dark:border-[#1F2937] py-16 px-4 sm:px-6 bg-slate-100 dark:bg-[#111827] transition-colors duration-200"
     >
-      <div class="max-w-[1200px] mx-auto grid md:grid-cols-4 gap-10">
+      <div class="max-w-[1200px] mx-auto grid lg:grid-cols-4 gap-10">
         <div>
           <div class="flex items-center gap-3 mb-5">
             <img :src="footerLogoSrc" alt="Annotic logo" class="h-12 w-auto" />

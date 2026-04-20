@@ -1,9 +1,9 @@
 <template>
   <div
-    class="max-w-6xl mx-auto rounded-2xl overflow-hidden border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] shadow-lg"
+    class="max-w-6xl mx-auto rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] shadow-lg"
   >
     <div
-      class="h-12 px-4 border-b border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] flex items-center gap-4 text-xs text-slate-600 dark:text-[#9CA3AF]"
+      class="h-12 px-3 sm:px-4 border-b border-slate-200 dark:border-[#1F2937] bg-slate-100 dark:bg-[#111827] flex items-center gap-3 sm:gap-4 text-xs text-slate-600 dark:text-[#9CA3AF]"
     >
       <div
         class="flex items-center justify-center w-8 h-8 rounded-full bg-[rgba(139,92,246,0.12)] border border-[#8B5CF6] text-[#8B5CF6] shadow-[0_0_18px_rgba(168,85,247,0.35)]"
@@ -21,28 +21,30 @@
           <path d="M12 8v8" />
         </svg>
       </div>
-      <div class="flex items-center gap-7 h-full">
+      <div class="flex items-center gap-4 sm:gap-7 h-full">
         <button
           class="h-full text-[#8B5CF6] border-b border-[#8B5CF6] font-medium"
         >
           Suggestions
         </button>
         <button
-          class="h-full hover:text-[#8B5CF6] transition-colors duration-200"
+          class="hidden sm:inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
         >
           Annotation tools
         </button>
         <button
-          class="h-full hover:text-[#8B5CF6] transition-colors duration-200"
+          class="hidden sm:inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
         >
           AI suggestions
         </button>
       </div>
     </div>
 
-    <div class="flex min-h-[490px] bg-slate-100 dark:bg-[#111827]">
+    <div
+      class="flex flex-col md:flex-row min-h-0 bg-slate-100 dark:bg-[#111827]"
+    >
       <aside
-        class="w-16 shrink-0 border-r border-slate-200 dark:border-[#1F2937] flex flex-col items-center py-6"
+        class="hidden md:flex w-16 shrink-0 border-r border-slate-200 dark:border-[#1F2937] flex-col items-center py-6"
       >
         <div class="flex flex-col items-center gap-6">
           <button
@@ -63,7 +65,9 @@
               <path d="M7 13h6" />
               <path d="M20 8v8" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2">Names</span>
+            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2"
+              >Names</span
+            >
           </button>
           <button
             class="flex flex-col items-center text-slate-600 dark:text-[#9CA3AF] hover:text-[#8B5CF6] transition-colors duration-200"
@@ -82,7 +86,10 @@
               <path d="m7 8 5-5 5 5" />
               <path d="m7 16 5 5 5-5" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center">Ingress</span>
+            <span
+              class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
+              >Ingress</span
+            >
           </button>
           <button
             class="flex flex-col items-center text-slate-600 dark:text-[#9CA3AF] hover:text-[#8B5CF6] transition-colors duration-200"
@@ -102,7 +109,10 @@
               <path d="m20 4-8 8" />
               <path d="m4 20 8-8" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center">Tagging</span>
+            <span
+              class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
+              >Tagging</span
+            >
           </button>
           <button
             class="flex flex-col items-center text-slate-600 dark:text-[#9CA3AF] hover:text-[#8B5CF6] transition-colors duration-200"
@@ -122,7 +132,10 @@
               <rect x="3" y="14" width="7" height="7" rx="1.5" />
               <rect x="14" y="14" width="7" height="7" rx="1.5" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center">Merge</span>
+            <span
+              class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
+              >Merge</span
+            >
           </button>
           <button
             class="flex flex-col items-center text-slate-600 dark:text-[#9CA3AF] hover:text-[#8B5CF6] transition-colors duration-200"
@@ -140,7 +153,10 @@
               <circle cx="12" cy="12" r="8" />
               <path d="m9 12 2 2 4-4" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center">Review</span>
+            <span
+              class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
+              >Review</span
+            >
           </button>
           <button
             class="flex flex-col items-center text-slate-600 dark:text-[#9CA3AF] hover:text-[#8B5CF6] transition-colors duration-200"
@@ -164,23 +180,26 @@
               <path d="m16.5 7.5-2.8 2.8" />
               <path d="m10.3 13.7-2.8 2.8" />
             </svg>
-            <span class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
+            <span
+              class="text-xs text-slate-600 dark:text-[#9CA3AF] mt-2 text-center"
               >Smart tools</span
             >
           </button>
         </div>
       </aside>
 
-      <div class="flex-1 p-6">
+      <div class="flex-1 p-3 sm:p-4 md:p-6">
         <div
-          class="relative h-[410px] rounded-xl overflow-hidden border border-slate-200 dark:border-[#1F2937] bg-[rgba(11,11,18,0.20)]"
+          class="relative h-[260px] sm:h-[330px] md:h-[410px] rounded-xl overflow-hidden border border-slate-200 dark:border-[#1F2937] bg-[rgba(11,11,18,0.20)]"
         >
           <img
             src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1800&q=80"
             alt="Car factory assembly line with multiple cars"
             class="absolute inset-0 w-full h-full object-cover"
           />
-          <div class="absolute inset-0 bg-[rgba(11,11,18,0.40)] backdrop-blur-[1px]"></div>
+          <div
+            class="absolute inset-0 bg-[rgba(11,11,18,0.40)] backdrop-blur-[1px]"
+          ></div>
           <div
             class="absolute inset-0 bg-gradient-to-b from-[rgba(11,11,18,0.40)] via-transparent to-[rgba(11,11,18,0.60)]"
           ></div>
@@ -257,11 +276,19 @@
         </div>
       </div>
 
-      <aside class="w-64 shrink-0 border-l border-slate-200 dark:border-[#1F2937] p-4">
-        <div class="text-slate-900 dark:text-[#E5E7EB] font-semibold text-xl mb-5">AI Suggestions</div>
+      <aside
+        class="hidden lg:block w-64 shrink-0 border-l border-slate-200 dark:border-[#1F2937] p-4"
+      >
+        <div
+          class="text-slate-900 dark:text-[#E5E7EB] font-semibold text-xl mb-5"
+        >
+          AI Suggestions
+        </div>
         <ul class="space-y-4 text-sm">
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
@@ -278,7 +305,9 @@
             <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
           </li>
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
@@ -295,7 +324,9 @@
             <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
           </li>
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
@@ -312,7 +343,9 @@
             <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
           </li>
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
@@ -329,7 +362,9 @@
             <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
           </li>
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
@@ -346,7 +381,9 @@
             <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
           </li>
           <li class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
               <svg
                 class="w-4 h-4 text-[#8B5CF6]"
                 viewBox="0 0 20 20"
