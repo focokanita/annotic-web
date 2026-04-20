@@ -25,7 +25,7 @@ onMounted(() => {
 
 <template>
   <nav
-    class="sticky top-0 z-50 border-b border-slate-200/70 dark:border-slate-800/60 bg-white dark:bg-slate-950 backdrop-blur-xl transition-colors duration-200"
+    class="sticky top-0 z-50 border-b border-slate-200 dark:border-[#1F2937] bg-white dark:bg-[#111827] backdrop-blur-xl transition-colors duration-200"
   >
     <div
       class="relative max-w-7xl mx-auto h-[70px] px-6 flex items-center justify-between"
@@ -45,22 +45,22 @@ onMounted(() => {
       >
         <a
           href="#features"
-          class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
+          class="text-slate-600 dark:text-[#9CA3AF] hover:text-[#22D3EE] transition-colors duration-200"
           >Features</a
         >
         <a
           href="#how-it-works"
-          class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
+          class="text-slate-600 dark:text-[#9CA3AF] hover:text-[#22D3EE] transition-colors duration-200"
           >How It Works</a
         >
         <a
           href="#use-cases"
-          class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
+          class="text-slate-600 dark:text-[#9CA3AF] hover:text-[#22D3EE] transition-colors duration-200"
           >Use Cases</a
         >
         <a
           href="#why-annotic"
-          class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
+          class="text-slate-600 dark:text-[#9CA3AF] hover:text-[#22D3EE] transition-colors duration-200"
           >Why Annotic</a
         >
       </div>
@@ -70,7 +70,7 @@ onMounted(() => {
         <button
           @click="handleToggle"
           :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
-          class="h-9 w-9 rounded-lg border-0 ring-0 outline-none shadow-none focus:outline-none focus:ring-0 appearance-none grid place-items-center text-slate-700 dark:text-slate-200 hover:bg-gray-200 dark:hover:bg-gray-800 transition"
+          class="h-9 w-9 rounded-lg border-0 ring-0 outline-none shadow-none focus:outline-none focus:ring-0 appearance-none grid place-items-center text-slate-600 dark:text-[#9CA3AF] hover:bg-slate-200 dark:hover:bg-[#1F2937] hover:text-[#22D3EE] transition"
         >
           <!-- Sun Icon (shown in dark mode) -->
           <svg
@@ -110,12 +110,12 @@ onMounted(() => {
         </button>
 
         <button
-          class="px-5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/40 text-sm font-semibold text-slate-900 dark:text-white hover:bg-[rgba(124,58,237,0.15)] dark:hover:bg-purple-500/20 transition-colors duration-200"
+          class="px-5 py-2 rounded-xl bg-transparent text-sm font-semibold text-slate-900 dark:text-[#E5E7EB] hover:bg-[rgba(139,92,246,0.10)] transition-colors duration-200"
         >
           Try Demo
         </button>
         <button
-          class="px-5 py-2 rounded-xl text-sm font-semibold text-white dark:text-white bg-gradient-to-r from-violet-500 to-blue-500 hover:shadow-[0_14px_40px_rgba(99,102,241,0.35)] dark:hover:shadow-[0_14px_40px_rgba(99,102,241,0.25)] transition-all duration-200"
+          class="px-5 py-2 rounded-xl text-sm font-semibold text-white bg-[#1E3A8A] hover:bg-[#2563EB] transition-colors duration-200"
         >
           Download
         </button>

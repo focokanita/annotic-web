@@ -5,6 +5,22 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --ds-primary: #5b21b6;
+    --ds-primary-hover: #6d28d9;
+    --ds-secondary: #1e3a8a;
+    --ds-secondary-hover: #2563eb;
+    --ds-neon-violet: #8b5cf6;
+    --ds-electric-cyan: #22d3ee;
+    --ds-bg-main: #0b0b12;
+    --ds-bg-panel: #111827;
+    --ds-bg-hover-panel: #1f2937;
+    --ds-text-primary: #e5e7eb;
+    --ds-text-secondary: #9ca3af;
+    --ds-text-disabled: #6b7280;
+    --ds-ghost-hover: rgba(139, 92, 246, 0.1);
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -12,6 +28,14 @@
   html,
   body {
     font-family: "Inter", sans-serif;
+    background-color: #ffffff;
+    color: #0f172a;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: var(--ds-bg-main);
+    color: var(--ds-text-primary);
   }
 
   h1,
@@ -32,7 +56,11 @@
   p {
     font-weight: 400;
     line-height: 1.6;
-    color: rgb(156 163 175) !important;
+    color: #64748b;
+  }
+
+  html.dark p {
+    color: var(--ds-text-secondary);
   }
 
   button {
