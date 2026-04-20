@@ -21,19 +21,21 @@
           <path d="M12 8v8" />
         </svg>
       </div>
-      <div class="flex items-center gap-4 sm:gap-7 h-full">
+      <div
+        class="flex items-center gap-3 sm:gap-7 h-full overflow-x-auto whitespace-nowrap"
+      >
         <button
           class="h-full text-[#8B5CF6] border-b border-[#8B5CF6] font-medium"
         >
           Suggestions
         </button>
         <button
-          class="hidden sm:inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
+          class="inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
         >
           Annotation tools
         </button>
         <button
-          class="hidden sm:inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
+          class="inline-flex h-full items-center hover:text-[#8B5CF6] transition-colors duration-200"
         >
           AI suggestions
         </button>
@@ -274,6 +276,132 @@
             class="absolute left-[4%] top-[58%] w-[9%] h-[14%] border-2 border-[#8B5CF6] rounded-sm opacity-75"
           ></div>
         </div>
+      </div>
+
+      <div
+        class="lg:hidden border-t border-slate-200 dark:border-[#1F2937] p-4"
+      >
+        <div
+          class="text-slate-900 dark:text-[#E5E7EB] font-semibold text-lg mb-4"
+        >
+          AI Suggestions
+        </div>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>95% Person</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>95% Person</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>47% Person</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>AI Suggestion</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>87% Car</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span
+              class="inline-flex items-center gap-2 text-slate-900 dark:text-[#E5E7EB]"
+            >
+              <svg
+                class="w-4 h-4 text-[#8B5CF6]"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M16.707 5.293a1 1 0 0 1 0 1.414l-8 8a1 1 0 0 1-1.414 0l-4-4a1 1 0 0 1 1.414-1.414L8 12.586l7.293-7.293a1 1 0 0 1 1.414 0Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span>85% Person</span>
+            </span>
+            <span class="text-slate-600 dark:text-[#9CA3AF] text-xs">8%</span>
+          </li>
+        </ul>
       </div>
 
       <aside
