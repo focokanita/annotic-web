@@ -3,6 +3,16 @@ import { onMounted, ref } from "vue";
 import { useTheme } from "@/composables/useTheme";
 
 const { toggleTheme } = useTheme();
+const {
+  app: { baseURL },
+} = useRuntimeConfig();
+
+const publicBase = baseURL.endsWith("/") ? baseURL : `${baseURL}/`;
+const publicSrc = (path: string) => `${publicBase}${path}`;
+
+const logoSrc = publicSrc("logo.png");
+const nameColorSrc = publicSrc("images/name%20color.png");
+
 const isDark = ref(
   import.meta.client
     ? document.documentElement.classList.contains("dark")
@@ -31,13 +41,9 @@ onMounted(() => {
       class="relative max-w-7xl mx-auto h-[70px] px-6 flex items-center justify-between"
     >
       <div class="flex items-center gap-[0.0rem] -ml-16 shrink-0">
-        <img src="/logo.png" alt="Annotic logo" class="h-12 w-auto" />
+        <img :src="logoSrc" alt="Annotic logo" class="h-12 w-auto" />
 
-        <img
-          src="/images/name color.png"
-          alt="Annotic"
-          class="h-11 w-auto -ml-6"
-        />
+        <img :src="nameColorSrc" alt="Annotic" class="h-11 w-auto -ml-6" />
       </div>
 
       <div

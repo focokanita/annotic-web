@@ -1,10 +1,27 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref } from "vue";
+import { computed, onMounted, onUnmounted, ref } from "vue";
 import { Car, Factory, HeartPulse, Leaf, ShoppingBag } from "lucide-vue-next";
 import PreviewDemo from "./PreviewDemo.vue";
 
+const {
+  app: { baseURL },
+} = useRuntimeConfig();
+
+const publicBase = baseURL.endsWith("/") ? baseURL : `${baseURL}/`;
+const publicSrc = (path: string) => `${publicBase}${path}`;
+
+const whyNameSrc = publicSrc("images/name%20color.png");
+const footerNameBlackSrc = publicSrc("images/name%20black.png");
+const footerNameWhiteSrc = publicSrc("images/name%20white.png");
+
 const isDark = ref(false);
 let themeObserver: MutationObserver | null = null;
+
+const footerLogoSrc = computed(() =>
+  isDark.value
+    ? publicSrc("images/logo%20white.png")
+    : publicSrc("images/logo%20black.png"),
+);
 
 const scrollToSection = (sectionId: string) => {
   const target = document.getElementById(sectionId);
@@ -205,11 +222,7 @@ onUnmounted(() => {
               style="gap: 0em"
             >
               <span class="mr-[-0.9em]">Why</span>
-              <img
-                src="/images/name color.png"
-                alt="Annotic"
-                class="h-[1.7em] w-auto"
-              />
+              <img :src="whyNameSrc" alt="Annotic" class="h-[1.7em] w-auto" />
               <span style="margin-left: -0.99em">?</span>
             </span>
           </h2>
@@ -435,20 +448,14 @@ onUnmounted(() => {
       <div class="max-w-[1200px] mx-auto grid md:grid-cols-4 gap-10">
         <div>
           <div class="flex items-center gap-3 mb-5">
+            <img :src="footerLogoSrc" alt="Annotic logo" class="h-12 w-auto" />
             <img
-              :src="
-                isDark ? '/images/logo white.png' : '/images/logo black.png'
-              "
-              alt="Annotic logo"
-              class="h-12 w-auto"
-            />
-            <img
-              src="/images/name black.png"
+              :src="footerNameBlackSrc"
               alt="Annotic"
               class="h-[40px] w-auto -ml-8 block dark:hidden"
             />
             <img
-              src="/images/name white.png"
+              :src="footerNameWhiteSrc"
               alt="Annotic"
               class="h-[40px] w-auto -ml-8 hidden dark:block"
             />
